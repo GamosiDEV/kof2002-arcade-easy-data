@@ -1,0 +1,49 @@
+Pasta de imagens do KOF 2002 Guia de Golpes
+
+Esta pasta "imagens" precisa ficar ao lado do arquivo kof2002-guia-de-golpes.html, na mesma pasta.
+O guia mostra sozinho a imagem de cada lutador que estiver aqui, em qualquer computador ou navegador.
+Voce tambem pode colocar imagens suas aqui com o nome certo (.jpg ou .png):
+
+kyo.jpg  =  Kyo Kusanagi
+benimaru.jpg  =  Benimaru Nikaido
+goro-daimon.jpg  =  Goro Daimon
+terry.jpg  =  Terry Bogard
+andy.jpg  =  Andy Bogard
+joe.jpg  =  Joe Higashi
+ryo.jpg  =  Ryo Sakazaki
+robert.jpg  =  Robert Garcia
+takuma.jpg  =  Takuma Sakazaki
+leona.jpg  =  Leona Heidern
+ralf.jpg  =  Ralf Jones
+clark.jpg  =  Clark Still
+athena.jpg  =  Athena Asamiya
+kensou.jpg  =  Sie Kensou
+chin.jpg  =  Chin Gentsai
+mai.jpg  =  Mai Shiranui
+yuri.jpg  =  Yuri Sakazaki
+may-lee.jpg  =  May Lee
+kim.jpg  =  Kim Kaphwan
+chang.jpg  =  Chang Koehan
+choi.jpg  =  Choi Bounge
+iori.jpg  =  Iori Yagami
+mature.jpg  =  Mature
+vice.jpg  =  Vice
+yamazaki.jpg  =  Ryuji Yamazaki
+blue-mary.jpg  =  Blue Mary
+billy-kane.jpg  =  Billy Kane
+yashiro.jpg  =  Yashiro Nanakase
+shermie.jpg  =  Shermie
+chris.jpg  =  Chris
+k-prime.jpg  =  K'
+maxima.jpg  =  Maxima
+whip.jpg  =  Whip
+vanessa.jpg  =  Vanessa
+seth.jpg  =  Seth
+ramon.jpg  =  Ramón
+kula.jpg  =  Kula Diamond
+k9999.jpg  =  K9999
+angel.jpg  =  Ángel
+orochi-yashiro.jpg  =  Orochi Yashiro
+orochi-shermie.jpg  =  Orochi Shermie
+orochi-chris.jpg  =  Orochi Chris
+kusanagi.jpg  =  Kusanagi
